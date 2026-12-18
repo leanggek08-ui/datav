@@ -1,0 +1,374 @@
+year,regions_or_country_of_residence,purpose_of_visit,number_of_arrivals
+2025,Afghanistan,Holiday,212
+2025,Afghanistan,Business,34
+2025,Africa,Holiday,11268
+2025,Africa,Business,3622
+2025,Africa,Others,24
+2025,Algeria,Holiday,345
+2025,Algeria,Business,40
+2025,Americas,Holiday,207111
+2025,Americas,Business,22562
+2025,Americas,Others,54550
+2025,Argentina,Holiday,4227
+2025,Argentina,Business,131
+2025,Argentina,Others,5
+2025,ASEAN (Southeast Asia),Holiday,2220533
+2025,ASEAN (Southeast Asia),Business,547555
+2025,ASEAN (Southeast Asia),Others,4972
+2025,Asia and the Pacific,Holiday,3066470
+2025,Asia and the Pacific,Business,1474383
+2025,Asia and the Pacific,Others,41988
+2025,Australia,Holiday,77310
+2025,Australia,Business,7270
+2025,Australia,Others,18995
+2025,Austria,Holiday,7592
+2025,Austria,Business,305
+2025,Austria,Others,299
+2025,Azerbaijan,Holiday,303
+2025,Azerbaijan,Business,99
+2025,Bahrain,Holiday,63
+2025,Bahrain,Business,11
+2025,Bahrain,Others,3
+2025,Bangladesh,Holiday,7655
+2025,Bangladesh,Business,20102
+2025,Bangladesh,Others,1
+2025,Belgium,Holiday,13087
+2025,Belgium,Business,962
+2025,Belgium,Others,747
+2025,Bhutan,Holiday,111
+2025,Bhutan,Business,190
+2025,Bhutan,Others,1
+2025,Brazil,Holiday,7300
+2025,Brazil,Business,1082
+2025,Brazil,Others,6
+2025,Brunei Darussalam,Holiday,383
+2025,Brunei Darussalam,Business,76
+2025,Brunei Darussalam,Others,3
+2025,Bulgaria,Holiday,3232
+2025,Bulgaria,Business,106
+2025,Bulgaria,Others,6
+2025,Cameroon,Holiday,403
+2025,Cameroon,Business,192
+2025,Canada,Holiday,33955
+2025,Canada,Business,3969
+2025,Canada,Others,6496
+2025,Central / Eastern Europe,Holiday,117610
+2025,Central / Eastern Europe,Business,9077
+2025,Central / Eastern Europe,Others,182
+2025,Central America,Holiday,873
+2025,Central America,Business,90
+2025,Chile,Holiday,2853
+2025,Chile,Business,168
+2025,Chile,Others,3
+2025,China,Holiday,458860
+2025,China,Business,739709
+2025,China,Others,3112
+2025,Colombia,Holiday,3100
+2025,Colombia,Business,279
+2025,Colombia,Others,1
+2025,Congo,Holiday,21
+2025,Congo,Business,10
+2025,Costa Rica,Holiday,683
+2025,Costa Rica,Business,15
+2025,Croatia,Holiday,1267
+2025,Croatia,Business,99
+2025,Croatia,Others,1
+2025,Cuba,Holiday,357
+2025,Cuba,Business,139
+2025,Cuba,Others,1
+2025,Cyprus,Holiday,347
+2025,Cyprus,Business,6
+2025,Cyprus,Others,1
+2025,Czech Republic,Holiday,6045
+2025,Czech Republic,Business,337
+2025,Czech Republic,Others,14
+2025,Denmark,Holiday,8787
+2025,Denmark,Business,529
+2025,Denmark,Others,104
+2025,East Mediterranean Europe,Holiday,21399
+2025,East Mediterranean Europe,Business,3459
+2025,East Mediterranean Europe,Others,20
+2025,Ecuador,Holiday,618
+2025,Ecuador,Business,53
+2025,Egypt,Holiday,496
+2025,Egypt,Business,469
+2025,Egypt,Others,2
+2025,El Salvador,Holiday,73
+2025,El Salvador,Business,44
+2025,Estonia,Holiday,1284
+2025,Estonia,Business,51
+2025,Estonia,Others,3
+2025,Europe,Holiday,606425
+2025,Europe,Business,50336
+2025,Europe,Others,27625
+2025,Fiji,Holiday,228
+2025,Fiji,Business,96
+2025,Fiji,Others,1
+2025,Finland,Holiday,3159
+2025,Finland,Business,273
+2025,Finland,Others,82
+2025,France,Holiday,101801
+2025,France,Business,12241
+2025,France,Others,22159
+2025,Germany,Holiday,67933
+2025,Germany,Business,4354
+2025,Germany,Others,1008
+2025,Ghana,Holiday,491
+2025,Ghana,Business,73
+2025,Grand Total,Holiday,3893767
+2025,Grand Total,Business,1551791
+2025,Grand Total,Others,124194
+2025,Greece,Holiday,2536
+2025,Greece,Business,102
+2025,Greece,Others,3
+2025,Honduras,Holiday,67
+2025,Honduras,Business,26
+2025,Hong Kong (China),Holiday,100
+2025,Hong Kong (China),Business,5
+2025,Hong Kong (China),Others,3
+2025,Hungary,Holiday,4922
+2025,Hungary,Business,195
+2025,Hungary,Others,38
+2025,Iceland,Holiday,646
+2025,Iceland,Business,29
+2025,Iceland,Others,1
+2025,India,Holiday,50755
+2025,India,Business,20274
+2025,India,Others,17
+2025,Indonesia,Holiday,50633
+2025,Indonesia,Business,99053
+2025,Indonesia,Others,154
+2025,Iran,Holiday,1102
+2025,Iran,Business,131
+2025,Iraq,Holiday,172
+2025,Iraq,Business,41
+2025,Ireland,Holiday,9789
+2025,Ireland,Business,760
+2025,Ireland,Others,38
+2025,Israel,Holiday,14184
+2025,Israel,Business,279
+2025,Israel,Others,11
+2025,Italy,Holiday,34315
+2025,Italy,Business,1551
+2025,Italy,Others,147
+2025,Jamaica,Holiday,50
+2025,Jamaica,Business,5
+2025,Japan,Holiday,76463
+2025,Japan,Business,28375
+2025,Japan,Others,1151
+2025,Jordan,Holiday,300
+2025,Jordan,Business,75
+2025,Jordan,Others,1
+2025,Kazakhstan,Holiday,4244
+2025,Kazakhstan,Business,742
+2025,Kazakhstan,Others,18
+2025,Kenya,Holiday,559
+2025,Kenya,Business,110
+2025,Korea (ROK),Holiday,114255
+2025,Korea (ROK),Business,32438
+2025,Korea (ROK),Others,5905
+2025,Kuwait,Holiday,127
+2025,Kuwait,Business,14
+2025,Kuwait,Others,1
+2025,Kyrgyzstan,Holiday,1022
+2025,Kyrgyzstan,Business,346
+2025,Lao PDR,Holiday,119826
+2025,Lao PDR,Business,11579
+2025,Lao PDR,Others,67
+2025,Latvia,Holiday,938
+2025,Latvia,Business,66
+2025,Liberia,Holiday,68
+2025,Liberia,Business,28
+2025,Lithuania,Holiday,1955
+2025,Lithuania,Business,78
+2025,Lithuania,Others,2
+2025,Luxembourg,Holiday,604
+2025,Luxembourg,Business,47
+2025,Luxembourg,Others,8
+2025,Macau (China),Holiday,1
+2025,Malaysia,Holiday,56985
+2025,Malaysia,Business,37930
+2025,Malaysia,Others,1353
+2025,Maldives,Holiday,264
+2025,Maldives,Business,40
+2025,Malta,Holiday,1841
+2025,Malta,Business,475
+2025,Malta,Others,11
+2025,Mexico,Holiday,7078
+2025,Mexico,Business,461
+2025,Mexico,Others,2
+2025,Middle East,Holiday,2493
+2025,Middle East,Business,888
+2025,Middle East,Others,7
+2025,Monaco,Holiday,43
+2025,Mongolia,Holiday,903
+2025,Mongolia,Business,267
+2025,Mongolia,Others,7
+2025,Morocco,Holiday,993
+2025,Morocco,Business,182
+2025,Myanmar,Holiday,15122
+2025,Myanmar,Business,21704
+2025,Myanmar,Others,10
+2025,Nepal,Holiday,2141
+2025,Nepal,Business,7529
+2025,Nepal,Others,6
+2025,Netherlands,Holiday,22296
+2025,Netherlands,Business,1622
+2025,Netherlands,Others,536
+2025,New Zealand,Holiday,11997
+2025,New Zealand,Business,946
+2025,New Zealand,Others,4647
+2025,Nigeria,Holiday,228
+2025,Nigeria,Business,330
+2025,Nigeria,Others,1
+2025,North Africa,Holiday,1912
+2025,North Africa,Business,355
+2025,North America,Holiday,184712
+2025,North America,Business,20080
+2025,North America,Others,54457
+2025,Northeast Asia,Holiday,686525
+2025,Northeast Asia,Business,853996
+2025,Northeast Asia,Others,13344
+2025,Northern Europe,Holiday,153490
+2025,Northern Europe,Business,11318
+2025,Northern Europe,Others,1365
+2025,Norway,Holiday,6047
+2025,Norway,Business,357
+2025,Norway,Others,229
+2025,Oceania,Holiday,89535
+2025,Oceania,Business,8312
+2025,Oceania,Others,23643
+2025,Oman,Holiday,139
+2025,Oman,Business,2
+2025,Other Africa,Holiday,1583
+2025,Other Africa,Business,783
+2025,Other Africa,Others,8
+2025,Other America,Holiday,1134
+2025,Other America,Business,526
+2025,Other America,Others,73
+2025,Other Asia & the Pacific,Holiday,525
+2025,Other Asia & the Pacific,Business,786
+2025,Other Europe,Holiday,4020
+2025,Other Europe,Business,2039
+2025,Other Europe,Others,21
+2025,Other Middle East,Holiday,288
+2025,Other Middle East,Business,53
+2025,Pakistan,Holiday,5003
+2025,Pakistan,Business,12856
+2025,Pakistan,Others,4
+2025,Palestine,Holiday,38
+2025,Palestine,Business,21
+2025,Peru,Holiday,994
+2025,Peru,Business,85
+2025,Peru,Others,5
+2025,Philippines,Holiday,46904
+2025,Philippines,Business,21909
+2025,Philippines,Others,51
+2025,Poland,Holiday,22938
+2025,Poland,Business,1415
+2025,Poland,Others,9
+2025,Portugal,Holiday,5836
+2025,Portugal,Business,173
+2025,Portugal,Others,3
+2025,Qatar,Holiday,29
+2025,Qatar,Business,3
+2025,Romania,Holiday,4032
+2025,Romania,Business,189
+2025,Romania,Others,2
+2025,Russian Federation,Holiday,56932
+2025,Russian Federation,Business,3550
+2025,Russian Federation,Others,65
+2025,Saudi Arabia,Holiday,335
+2025,Saudi Arabia,Business,93
+2025,Serbia,Holiday,1128
+2025,Serbia,Business,88
+2025,Singapore,Holiday,37703
+2025,Singapore,Business,6017
+2025,Singapore,Others,469
+2025,Slovakia,Holiday,2542
+2025,Slovakia,Business,124
+2025,Slovakia,Others,9
+2025,Slovenia,Holiday,1148
+2025,Slovenia,Business,78
+2025,Slovenia,Others,4
+2025,South Africa,Holiday,4842
+2025,South Africa,Business,1548
+2025,South Africa,Others,8
+2025,South America,Holiday,20392
+2025,South America,Business,1866
+2025,South America,Others,20
+2025,Southern Asia,Holiday,69352
+2025,Southern Asia,Business,63734
+2025,Southern Asia,Others,29
+2025,Southern Europe,Holiday,82486
+2025,Southern Europe,Business,3569
+2025,Southern Europe,Others,215
+2025,Spain,Holiday,34068
+2025,Spain,Business,997
+2025,Spain,Others,45
+2025,Srilanka,Holiday,2109
+2025,Srilanka,Business,2578
+2025,Subsaharan Africa,Holiday,7773
+2025,Subsaharan Africa,Business,2484
+2025,Subsaharan Africa,Others,16
+2025,Sudan,Holiday,135
+2025,Sudan,Business,7
+2025,Sweden,Holiday,7402
+2025,Sweden,Business,545
+2025,Sweden,Others,255
+2025,Switzerland,Holiday,14064
+2025,Switzerland,Business,1343
+2025,Switzerland,Others,1065
+2025,Syria,Holiday,150
+2025,Syria,Business,65
+2025,Taiwan (China),Holiday,35943
+2025,Taiwan (China),Business,53202
+2025,Taiwan (China),Others,3166
+2025,Tajikistan,Holiday,323
+2025,Tajikistan,Business,268
+2025,Tanzania,Holiday,306
+2025,Tanzania,Business,15
+2025,Tanzania,Others,7
+2025,Thailand,Holiday,962172
+2025,Thailand,Business,58608
+2025,Thailand,Others,1963
+2025,Timor Leste,Holiday,99
+2025,Timor Leste,Business,184
+2025,Timor Leste,Others,2
+2025,Tunisia,Holiday,439
+2025,Tunisia,Business,126
+2025,Turkey,Holiday,7215
+2025,Turkey,Business,3180
+2025,Turkey,Others,9
+2025,Turkmenistan,Holiday,663
+2025,Turkmenistan,Business,304
+2025,Uganda,Holiday,729
+2025,Uganda,Business,60
+2025,Ukraine,Holiday,4407
+2025,Ukraine,Business,801
+2025,Ukraine,Others,14
+2025,United Arab Emirates,Holiday,253
+2025,United Arab Emirates,Business,20
+2025,United Kingdom,Holiday,117660
+2025,United Kingdom,Business,8825
+2025,United Kingdom,Others,656
+2025,United States of America,Holiday,143322
+2025,United States of America,Business,15511
+2025,United States of America,Others,47958
+2025,Uruguay,Holiday,1064
+2025,Uruguay,Business,10
+2025,Uzbekistan,Holiday,1828
+2025,Uzbekistan,Business,406
+2025,Uzbekistan,Others,2
+2025,Venezuela,Holiday,236
+2025,Venezuela,Business,58
+2025,Vietnam,Holiday,930706
+2025,Vietnam,Business,290495
+2025,Vietnam,Others,900
+2025,Western Europe,Holiday,227420
+2025,Western Europe,Business,20874
+2025,Western Europe,Others,25822
+2025,Yemen,Holiday,103
+2025,Yemen,Business,21
+2025,Zimbabwe,Holiday,126
+2025,Zimbabwe,Business,118
